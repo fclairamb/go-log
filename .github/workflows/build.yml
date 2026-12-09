@@ -34,7 +34,7 @@ jobs:
         if: matrix.lint
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.15.0
+          version: v2.16.0
       # Install Go
       - name: Setup go
         uses: actions/setup-go@v7
